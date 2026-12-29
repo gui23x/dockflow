@@ -1,3 +1,6 @@
+
+https://github.com/user-attachments/assets/a7265f42-be8f-4fa2-a6fb-693e1529d3eb
+
 # dockflow
 
 Utilitário open source para macOS que utiliza as laterais livres do Dock para acesso rápido a arquivos, capturas recentes, downloads e notas, desenvolvido em Python com bindings nativos via PyObjC (AppKit, Quartz e QuickLook).
