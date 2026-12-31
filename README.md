@@ -1,35 +1,43 @@
+<div align="center">
+  <h1>dockflow</h1>
+  <p>Native macOS utility that turns the free space beside your Dock into a shelf for files, recent screenshots, downloads, and notes.</p>
+
+  <p>
+    <a href="https://github.com/gui23x/dockflow/releases/latest">
+      <img src="https://img.shields.io/github/v/release/gui23x/dockflow?style=flat-square" alt="Release">
+    </a>
+    <img src="https://img.shields.io/badge/macOS-12%2B-black?style=flat-square&logo=apple" alt="macOS 12+">
+    <img src="https://img.shields.io/badge/Python-3.10%2B-blue?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+">
+    <img src="https://img.shields.io/github/license/gui23x/dockflow?style=flat-square" alt="License">
+  </p>
+
+  <p>
+    <a href="https://github.com/gui23x/dockflow/releases/latest"><strong>Download Latest Release (.dmg)</strong></a>
+  </p>
+</div>
+
+---
 
 https://github.com/user-attachments/assets/a7265f42-be8f-4fa2-a6fb-693e1529d3eb
 
-# dockflow
+> Built with Python and native PyObjC bindings (AppKit, Quartz, and QuickLook).
 
-Utilitário open source para macOS que utiliza as laterais livres do Dock para acesso rápido a arquivos, capturas recentes, downloads e notas, desenvolvido em Python com bindings nativos via PyObjC (AppKit, Quartz e QuickLook).
+## Features
 
-## Funcionalidades
+- **Shelf:** Temporary drag-and-drop area for files and folders. Dragging an item into a Finder folder moves it and removes it from the shelf (hold `Option` to copy). Includes a freeze mode to pin items and individual remove buttons.
+- **Recent:** Displays only screenshots and screen recordings, with pagination to browse older captures.
+- **Downloads:** Lists recent files from `~/Downloads` with single-click opening.
+- **Notes:** Optional quick-notes scratchpad with automatic local saving.
+- **Hover Preview:** Preview images, videos, and PDFs simply by hovering over any item using `QLPreviewView`.
+- **Context Menu:** Right-click to copy an image directly to the clipboard, copy the file, open, or reveal in Finder.
+- **Kanban Layout:** Customization window to move modules between Left Side, Right Side, and Hidden, reorder items, and switch panel sizes (Small, Medium, Large).
+- **Responsive Positioning:** Tracks Dock dimensions and position in real time, automatically shifting panels upward when the Dock spans the full screen width.
+- **Launch at Login:** Option to register or remove a user `LaunchAgent`.
 
-- **Prateleira**: área de transferência temporária para arquivos e pastas. Ao arrastar um item para uma pasta no Finder, o arquivo é movido e removido da prateleira. Segure `Option` ao arrastar para forçar cópia. Inclui modo congelado para acesso rápido fixo e botão para remover itens individualmente.
-- **Recentes**: exibe exclusivamente capturas de tela e gravações de vídeo em tela, com navegação por páginas para visualizar registros anteriores.
-- **Downloads**: lista os arquivos recentes da pasta `~/Downloads` com abertura direta em um clique.
-- **Notas**: bloco de notas rápidas opcional com salvamento automático local.
-- **Pré-visualização no hover**: exibe imagens, vídeos e PDFs ao repousar o cursor sobre qualquer item, usando `QLPreviewView`.
-- **Menu de contexto**: clique com o botão direito para copiar a imagem diretamente para a área de transferência, copiar o arquivo, abrir ou revelar no Finder.
-- **Layout via Kanban**: janela de personalização para mover módulos entre Lado Esquerdo, Lado Direito e Ocultos, reordenar itens e alternar o tamanho dos painéis (Pequeno, Médio ou Grande).
-- **Posicionamento responsivo**: acompanha as dimensões e a posição do Dock e desloca os painéis para cima quando o Dock ocupa toda a largura útil.
-- **Iniciar com o sistema**: opção para registrar ou remover um `LaunchAgent` do usuário.
+## Installation
 
-## Requisitos
-
-- macOS 12 ou superior
-- Python 3.10 ou superior
-- Pacotes PyObjC:
-  - `pyobjc-framework-Cocoa`
-  - `pyobjc-framework-Quartz`
-  - `pyobjc-framework-QuickLookThumbnailing`
-  - `pyobjc-framework-ApplicationServices`
-
-## Execução em desenvolvimento
-
-Usando `uv`:
-
-```bash
-uv run src/dockflow/__init__.py
+1. Download `dockflow.dmg` from the [Latest Release](https://github.com/gui23x/dockflow/releases/latest).
+2. Open the `.dmg` and drag `dockflow` to your **Applications** folder.
+3. Since this build is not notarized, right-click the app and choose **Open** on first launch, or run:
+   ```bash
+   xattr -cr /Applications/dockflow.app
